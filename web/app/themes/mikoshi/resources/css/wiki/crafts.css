@@ -1,0 +1,141 @@
+/* resources/css/wiki/crafts.css */
+
+.mk-craft-list {
+  display: grid;
+  gap: 18px;
+}
+
+.mk-craft-card {
+  padding: 26px;
+  background: var(--mk-wiki-panel);
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-craft-card header > span {
+  color: var(--mk-wiki-blue);
+  font-size: 0.64rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+}
+
+.mk-craft-card h3 {
+  margin: 8px 0 22px;
+  font-family: "Orbitron", "Rajdhani", sans-serif;
+  font-size: 1.4rem;
+}
+
+.mk-craft-card__recipe {
+  display: grid;
+  grid-template-columns: auto 40px 160px;
+  gap: 24px;
+  align-items: center;
+}
+
+.mk-craft-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 86px);
+  gap: 6px;
+}
+
+.mk-craft-slot {
+  position: relative;
+  display: grid;
+  width: 86px;
+  height: 86px;
+  place-items: center;
+  background: #06090d;
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-craft-slot.has-item {
+  background: var(--mk-wiki-blue-soft);
+  border-color: rgba(24, 136, 255, 0.28);
+}
+
+.mk-craft-slot > span {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  font-family: "Orbitron", monospace;
+  font-size: 0.8rem;
+  background: #0e141d;
+  border: 1px solid var(--mk-wiki-blue);
+}
+
+.mk-craft-slot small {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  left: 4px;
+  overflow: hidden;
+  color: #9aa5b4;
+  font-size: 0.54rem;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mk-craft-card__arrow {
+  color: var(--mk-wiki-red);
+  font-size: 2rem;
+  text-align: center;
+}
+
+.mk-craft-card__result {
+  display: grid;
+  min-height: 160px;
+  place-items: center;
+  padding: 18px;
+  text-align: center;
+  background:
+    radial-gradient(circle, rgba(240, 38, 50, 0.16), transparent 65%),
+    #070a0f;
+  border: 1px solid rgba(240, 38, 50, 0.28);
+}
+
+.mk-craft-card__result > span {
+  display: grid;
+  width: 62px;
+  height: 62px;
+  place-items: center;
+  font-family: "Orbitron", monospace;
+  font-size: 1.3rem;
+  border: 3px solid var(--mk-wiki-red);
+  transform: rotate(45deg);
+}
+
+.mk-craft-card__result strong {
+  margin-top: 18px;
+  font-size: 0.82rem;
+}
+
+.mk-craft-card > p {
+  margin: 22px 0 0;
+  color: var(--mk-wiki-muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+  .mk-craft-card {
+    padding: 20px 14px;
+  }
+
+  .mk-craft-card__recipe {
+    grid-template-columns: 1fr;
+  }
+
+  .mk-craft-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .mk-craft-slot {
+    width: auto;
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .mk-craft-card__arrow {
+    transform: rotate(90deg);
+  }
+}

@@ -1,0 +1,73 @@
+/* resources/css/wiki/faq.css */
+
+.mk-faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.mk-faq-item {
+  background: var(--mk-wiki-panel);
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-faq-item > button {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 28px;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+  color: inherit;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.mk-faq-item > button > span {
+  color: var(--mk-wiki-blue);
+  font-family: "Orbitron", monospace;
+  font-size: 0.7rem;
+}
+
+.mk-faq-item > button i {
+  position: relative;
+  width: 24px;
+  height: 24px;
+}
+
+.mk-faq-item > button i::before,
+.mk-faq-item > button i::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 2px;
+  content: "";
+  background: #788496;
+  transform: translate(-50%, -50%);
+}
+
+.mk-faq-item > button i::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+  transition: transform 180ms ease;
+}
+
+.mk-faq-item > button[aria-expanded="true"] i::after {
+  transform: translate(-50%, -50%);
+}
+
+.mk-faq-item > div {
+  padding: 0 20px 20px 76px;
+  border-top: 1px solid var(--mk-wiki-border);
+}
+
+.mk-faq-item > div[hidden] {
+  display: none;
+}
+
+.mk-faq-item p {
+  margin: 18px 0 0;
+  color: var(--mk-wiki-muted);
+  line-height: 1.7;
+}

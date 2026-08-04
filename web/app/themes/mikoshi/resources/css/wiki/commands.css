@@ -1,0 +1,61 @@
+/* resources/css/wiki/commands.css */
+
+.mk-command-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.mk-command-card {
+  padding: 18px;
+  background: var(--mk-wiki-panel-soft);
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-command-card__meta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: #667182;
+  font-size: 0.65rem;
+}
+
+.mk-command-card__code {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  background: #05080c;
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-command-card__code code {
+  overflow: auto;
+  color: var(--mk-wiki-blue);
+  font-size: 0.9rem;
+}
+
+.mk-command-card__code button {
+  min-height: 34px;
+  padding: 0 11px;
+  color: #fff;
+  background: var(--mk-wiki-red-soft);
+  border: 1px solid rgba(240, 38, 50, 0.3);
+  cursor: pointer;
+}
+
+.mk-command-card p {
+  margin: 14px 0 0;
+  color: var(--mk-wiki-muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 680px) {
+  .mk-command-grid {
+    grid-template-columns: 1fr;
+  }
+}

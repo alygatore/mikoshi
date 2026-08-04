@@ -1,0 +1,429 @@
+/* resources/css/wiki/cards.css */
+
+.mk-wiki-hero-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 28px;
+  align-items: center;
+  padding: 34px;
+  background:
+    linear-gradient(120deg, var(--mk-wiki-red-soft), transparent 45%),
+    linear-gradient(300deg, var(--mk-wiki-blue-soft), transparent 45%),
+    var(--mk-wiki-panel);
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-wiki-hero-panel h2 {
+  margin: 10px 0 16px;
+  font-family: "Orbitron", "Rajdhani", sans-serif;
+  font-size: clamp(1.8rem, 4vw, 3.3rem);
+}
+
+.mk-wiki-hero-panel p {
+  margin: 0;
+  color: var(--mk-wiki-muted);
+  line-height: 1.75;
+}
+
+.mk-wiki-hero-panel__status {
+  display: grid;
+  gap: 10px;
+  padding: 24px;
+  background: rgba(5, 8, 12, 0.72);
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-wiki-hero-panel__status > span {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  color: #778395;
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+}
+
+.mk-wiki-hero-panel__status i {
+  width: 7px;
+  height: 7px;
+  background: #36df8a;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(54, 223, 138, 0.75);
+}
+
+.mk-wiki-hero-panel__status strong {
+  font-family: "Orbitron", monospace;
+  font-size: 1.2rem;
+}
+
+.mk-wiki-hero-panel__status small {
+  color: #667182;
+}
+
+.mk-wiki-dashboard {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.mk-wiki-dashboard__card {
+  display: grid;
+  gap: 10px;
+  min-height: 145px;
+  padding: 22px;
+  color: inherit;
+  text-decoration: none;
+  background: var(--mk-wiki-panel);
+  border: 1px solid var(--mk-wiki-border);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.mk-wiki-dashboard__card:hover {
+  border-color: rgba(240, 38, 50, 0.36);
+  box-shadow: 0 18px 44px rgba(240, 38, 50, 0.07);
+  transform: translateY(-4px);
+}
+
+.mk-wiki-dashboard__card > span {
+  color: var(--mk-wiki-blue);
+  font-family: "Orbitron", monospace;
+  font-size: 0.7rem;
+}
+
+.mk-wiki-dashboard__card > strong {
+  margin-top: auto;
+  font-family: "Orbitron", "Rajdhani", sans-serif;
+}
+
+.mk-wiki-dashboard__card > small {
+  color: #657181;
+}
+
+.mk-wiki-steps,
+.mk-wiki-card-grid,
+.mk-resource-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.mk-wiki-steps article {
+  padding: 22px;
+  background: var(--mk-wiki-panel-soft);
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-wiki-steps article:nth-child(odd) {
+  border-top: 2px solid var(--mk-wiki-red);
+}
+
+.mk-wiki-steps article:nth-child(even) {
+  border-top: 2px solid var(--mk-wiki-blue);
+}
+
+.mk-wiki-steps article > span {
+  color: #5c6878;
+  font-family: "Orbitron", monospace;
+  font-size: 0.7rem;
+}
+
+.mk-wiki-steps h3 {
+  margin: 28px 0 8px;
+}
+
+.mk-wiki-steps p {
+  margin: 0;
+  color: var(--mk-wiki-muted);
+  line-height: 1.65;
+}
+
+.mk-info-card,
+.mk-resource-card {
+  overflow: hidden;
+  padding: 26px;
+  background: var(--mk-wiki-panel);
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-info-card h2,
+.mk-resource-card h3 {
+  margin: 14px 0 12px;
+  font-family: "Orbitron", "Rajdhani", sans-serif;
+}
+
+.mk-info-card > p,
+.mk-resource-card p {
+  color: var(--mk-wiki-muted);
+  line-height: 1.7;
+}
+
+.mk-info-card h3 {
+  margin-top: 24px;
+  font-size: 0.88rem;
+}
+
+.mk-info-card ul,
+.mk-resource-card ul {
+  display: grid;
+  gap: 9px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mk-info-card li,
+.mk-resource-card li {
+  position: relative;
+  padding-left: 18px;
+  color: #b3bdca;
+  font-size: 0.86rem;
+}
+
+.mk-info-card li::before,
+.mk-resource-card li::before {
+  position: absolute;
+  top: 0.45em;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  content: "";
+  background: var(--mk-wiki-red);
+}
+
+.mk-info-card footer {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 24px -26px -26px;
+  padding: 18px 26px;
+  border-top: 1px solid var(--mk-wiki-border);
+}
+
+.mk-info-card footer span {
+  color: #667182;
+  font-size: 0.72rem;
+}
+
+.mk-info-card footer strong {
+  font-size: 0.8rem;
+  text-align: right;
+}
+
+.mk-wiki-badge {
+  display: inline-flex;
+  padding: 6px 9px;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid;
+}
+
+.mk-wiki-badge--red {
+  color: var(--mk-wiki-red);
+  background: var(--mk-wiki-red-soft);
+  border-color: rgba(240, 38, 50, 0.3);
+}
+
+.mk-wiki-badge--blue {
+  color: var(--mk-wiki-blue);
+  background: var(--mk-wiki-blue-soft);
+  border-color: rgba(24, 136, 255, 0.3);
+}
+
+.mk-resource-card {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 24px;
+}
+
+.mk-resource-card__visual {
+  display: grid;
+  min-height: 150px;
+  place-items: center;
+  background:
+    radial-gradient(circle, rgba(24, 136, 255, 0.16), transparent 60%),
+    #070a0f;
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-resource-card__visual span {
+  display: grid;
+  width: 74px;
+  height: 74px;
+  place-items: center;
+  font-family: "Orbitron", monospace;
+  font-size: 1.8rem;
+  font-weight: 900;
+  border: 3px solid var(--mk-wiki-red);
+  transform: rotate(45deg);
+}
+
+.mk-resource-card--blue .mk-resource-card__visual span {
+  border-color: var(--mk-wiki-blue);
+}
+
+.mk-resource-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mk-flow-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.mk-flow-line span {
+  position: relative;
+  padding: 12px 16px;
+  background: var(--mk-wiki-panel-soft);
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-flow-line span:not(:last-child)::after {
+  position: absolute;
+  top: 50%;
+  right: -13px;
+  color: var(--mk-wiki-red);
+  content: "›";
+  transform: translateY(-50%);
+}
+
+.mk-economy-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.mk-rank-tree {
+  display: grid;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.mk-rank-node {
+  position: relative;
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr);
+  gap: 22px;
+  padding: 24px;
+  background: var(--mk-wiki-panel-soft);
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-rank-node:not(:last-child)::after {
+  position: absolute;
+  bottom: -17px;
+  left: 52px;
+  width: 2px;
+  height: 17px;
+  content: "";
+  background: linear-gradient(var(--mk-wiki-blue), var(--mk-wiki-red));
+}
+
+.mk-rank-node__number {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  place-items: center;
+  color: var(--mk-wiki-red);
+  font-family: "Orbitron", monospace;
+  font-size: 0.75rem;
+  background: var(--mk-wiki-red-soft);
+  border: 1px solid rgba(240, 38, 50, 0.3);
+}
+
+.mk-rank-node h3 {
+  margin: 12px 0 18px;
+  font-family: "Orbitron", "Rajdhani", sans-serif;
+  font-size: 1.3rem;
+}
+
+.mk-rank-node strong {
+  display: block;
+  margin-top: 16px;
+  font-size: 0.78rem;
+}
+
+.mk-rank-node ul {
+  display: grid;
+  gap: 8px;
+  padding-left: 18px;
+  color: var(--mk-wiki-muted);
+}
+
+.mk-dungeon-flow {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.mk-dungeon-flow article {
+  padding: 18px;
+  background: var(--mk-wiki-panel-soft);
+  border: 1px solid var(--mk-wiki-border);
+}
+
+.mk-dungeon-flow article > span {
+  color: var(--mk-wiki-red);
+  font-family: "Orbitron", monospace;
+  font-size: 0.68rem;
+}
+
+.mk-dungeon-flow h3 {
+  margin: 28px 0 9px;
+  font-size: 0.95rem;
+}
+
+.mk-dungeon-flow p {
+  margin: 0;
+  color: var(--mk-wiki-muted);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .mk-wiki-dashboard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mk-dungeon-flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mk-dungeon-flow article:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 680px) {
+  .mk-wiki-hero-panel,
+  .mk-wiki-card-grid,
+  .mk-resource-grid,
+  .mk-wiki-steps,
+  .mk-wiki-dashboard,
+  .mk-economy-columns,
+  .mk-dungeon-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .mk-dungeon-flow article:last-child {
+    grid-column: auto;
+  }
+
+  .mk-resource-card {
+    grid-template-columns: 1fr;
+  }
+
+  .mk-wiki-hero-panel {
+    padding: 22px 18px;
+  }
+}

@@ -1,0 +1,17 @@
+@import "tailwindcss" theme(static);
+@import "./pages/home.css";
+@import "./pages/reglement.css";
+@import "./pages/vote.css";
+@import "./pages/boutique.css";
+@import "./wiki/cards.css";
+@import "./wiki/commands.css";
+@import "./wiki/crafts.css";
+@import "./wiki/faq.css";
+@import "./wiki/layout.css";
+@import "./wiki/search.css";
+@import "./wiki/sidebar.css";
+
+
+@source "../../app/**/*.php";
+@source "../**/*.blade.php";
+@source "../**/*.js";

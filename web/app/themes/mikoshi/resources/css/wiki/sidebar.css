@@ -1,0 +1,93 @@
+/* resources/css/wiki/sidebar.css */
+
+.mk-wiki-sidebar__brand {
+  display: grid;
+  gap: 6px;
+  padding: 24px 20px;
+  border-bottom: 1px solid var(--mk-wiki-border);
+}
+
+.mk-wiki-sidebar__brand span {
+  color: var(--mk-wiki-red);
+  font-family: "Orbitron", monospace;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+}
+
+.mk-wiki-sidebar__brand strong {
+  font-family: "Orbitron", "Rajdhani", sans-serif;
+  font-size: 1rem;
+}
+
+.mk-wiki-sidebar__brand small {
+  color: #5f6a79;
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+}
+
+.mk-wiki-sidebar__nav {
+  display: grid;
+  overflow-y: auto;
+  height: calc(100% - 160px);
+  padding: 10px;
+}
+
+.mk-wiki-sidebar__link {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 9px;
+  align-items: center;
+  min-height: 48px;
+  padding: 8px 10px;
+  color: #8a95a5;
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+.mk-wiki-sidebar__link > span {
+  color: #536071;
+  font-family: "Orbitron", monospace;
+  font-size: 0.65rem;
+}
+
+.mk-wiki-sidebar__link strong {
+  font-size: 0.82rem;
+}
+
+.mk-wiki-sidebar__link:hover,
+.mk-wiki-sidebar__link.is-active {
+  color: #fff;
+  background: linear-gradient(90deg, var(--mk-wiki-blue-soft), transparent);
+  border-left-color: var(--mk-wiki-blue);
+}
+
+.mk-wiki-sidebar__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 54px;
+  padding: 0 16px;
+  color: #5c6878;
+  font-family: "Orbitron", monospace;
+  font-size: 0.58rem;
+  border-top: 1px solid var(--mk-wiki-border);
+}
+
+.mk-wiki-sidebar__online {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+}
+
+.mk-wiki-sidebar__online i {
+  width: 7px;
+  height: 7px;
+  background: #36df8a;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(54, 223, 138, 0.75);
+}
