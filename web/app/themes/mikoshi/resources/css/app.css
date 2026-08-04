@@ -10,6 +10,8 @@
 @import "./wiki/layout.css";
 @import "./wiki/search.css";
 @import "./wiki/sidebar.css";
+@import "./pages/coming-soon.css";
+
 
 
 @source "../../app/**/*.php";

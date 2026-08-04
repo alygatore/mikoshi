@@ -9,7 +9,7 @@
 @php
   $serverIp = 'play.mikoshi.fr';
   $serverVersion = '26.2';
-  $discordUrl = 'https://discord.gg/4Ra5nXqAK';
+  $discordUrl = 'https://discord.gg/hF2XntNcu2';
 
   $navItems = [
     ['label' => 'Accueil', 'url' => home_url('/')],
