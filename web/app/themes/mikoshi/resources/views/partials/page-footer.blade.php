@@ -18,7 +18,7 @@
 
     <div>
       <h2 class="site-footer__title">Serveur</h2>
-      <button class="copy-inline" type="button" data-copy-value="play.mikoshi.fr">play.mikoshi.fr</button>
+      <button class="copy-inline" type="button" data-copy-value="playmikoshi.fr">playmikoshi.fr</button>
       <a href="#">Discord</a>
       <span>Java 1.20.6+</span>
     </div>

@@ -7,7 +7,7 @@
 
 @section('content')
 @php
-  $serverIp = 'play.mikoshi.fr';
+  $serverIp = 'playmikoshi.fr';
   $serverVersion = '26.2';
   $discordUrl = 'https://discord.gg/hF2XntNcu2';
 

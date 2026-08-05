@@ -9,7 +9,7 @@ Template Name: Attente lancement Mikoshi
 @section('content')
   @php
     $launchDate = $launchDate ?? null;
-    $serverIp = $serverIp ?? 'play.mikoshi.fr';
+    $serverIp = $serverIp ?? 'playmikoshi.fr';
     $discordUrl = $discordUrl ?? '#';
   @endphp
 

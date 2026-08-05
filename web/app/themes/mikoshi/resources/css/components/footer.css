@@ -1,0 +1,278 @@
+/* resources/css/components/footer.css */
+
+.mk-footer {
+  position: relative;
+  color: #f4f7fb;
+  background:
+    radial-gradient(circle at 10% 25%, rgba(24, 136, 255, 0.1), transparent 26rem),
+    radial-gradient(circle at 90% 20%, rgba(240, 38, 50, 0.1), transparent 28rem),
+    #05070b;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mk-footer__signal {
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  width: min(420px, 55vw);
+  height: 3px;
+  background: linear-gradient(90deg, #1888ff, #f02632);
+  box-shadow:
+    0 0 24px rgba(24, 136, 255, 0.45),
+    0 0 24px rgba(240, 38, 50, 0.45);
+  transform: translateX(-50%);
+}
+
+.mk-footer__main {
+  display: grid;
+  grid-template-columns: 1.35fr 0.75fr 0.85fr 1.1fr;
+  gap: clamp(30px, 5vw, 70px);
+  padding-top: 72px;
+  padding-bottom: 60px;
+}
+
+.mk-footer__identity > p,
+.mk-footer__community > p {
+  margin: 24px 0;
+  color: #8994a4;
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.mk-footer__brand {
+  display: inline-flex;
+  gap: 14px;
+  align-items: center;
+  color: inherit;
+  text-decoration: none;
+}
+
+.mk-footer__brand-mark {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  color: #fff;
+  font-family: "Orbitron", monospace;
+  font-weight: 900;
+  background: #0b1018;
+  border: 2px solid #f02632;
+  box-shadow:
+    -5px 0 18px rgba(240, 38, 50, 0.2),
+    5px 0 18px rgba(24, 136, 255, 0.2);
+  transform: rotate(45deg);
+}
+
+.mk-footer__brand > span:last-child {
+  display: grid;
+  gap: 2px;
+}
+
+.mk-footer__brand strong {
+  font-family: "Orbitron", "Rajdhani", sans-serif;
+  font-size: 1.35rem;
+  letter-spacing: 0.04em;
+}
+
+.mk-footer__brand small {
+  color: #f02632;
+  font-size: 0.61rem;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+}
+
+.mk-footer__brand em {
+  color: #1888ff;
+  font-style: normal;
+}
+
+.mk-footer__server {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+  background: rgba(10, 14, 21, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mk-footer__server-status {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  color: #6f7b8c;
+  font-size: 0.61rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+}
+
+.mk-footer__server-status i {
+  width: 7px;
+  height: 7px;
+  background: #39df8b;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(57, 223, 139, 0.75);
+}
+
+.mk-footer__server strong {
+  overflow-wrap: anywhere;
+  font-family: "Orbitron", monospace;
+  font-size: 0.94rem;
+}
+
+.mk-footer__server button {
+  width: max-content;
+  padding: 0;
+  color: #1888ff;
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 800;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.mk-footer__title {
+  display: block;
+  margin-bottom: 20px;
+  color: #647080;
+  font-size: 0.64rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+}
+
+.mk-footer__column nav {
+  display: grid;
+  gap: 3px;
+}
+
+.mk-footer__column a,
+.mk-footer__column button {
+  display: grid;
+  grid-template-columns: 26px 1fr;
+  gap: 9px;
+  align-items: center;
+  min-height: 38px;
+  padding: 0;
+  color: #9ba6b5;
+  font: inherit;
+  font-size: 0.8rem;
+  text-align: left;
+  text-decoration: none;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  transition: color 180ms ease;
+}
+
+.mk-footer__column a:hover,
+.mk-footer__column button:hover {
+  color: #fff;
+}
+
+.mk-footer__column a span,
+.mk-footer__column button span {
+  color: #4f5b6b;
+  font-family: "Orbitron", monospace;
+  font-size: 0.58rem;
+}
+
+.mk-footer__community h2 {
+  margin: 0;
+  font-family: "Orbitron", "Rajdhani", sans-serif;
+  font-size: clamp(1.5rem, 3vw, 2.3rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.mk-footer__discord {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: 0 16px;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 900;
+  text-decoration: none;
+  background: rgba(240, 38, 50, 0.12);
+  border: 1px solid rgba(240, 38, 50, 0.3);
+  transition:
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.mk-footer__discord:hover {
+  background: #f02632;
+  box-shadow: 0 14px 30px rgba(240, 38, 50, 0.22);
+}
+
+.mk-footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.mk-footer__bottom .mk-container {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 54px;
+  color: #556171;
+  font-family: "Orbitron", monospace;
+  font-size: 0.56rem;
+  letter-spacing: 0.1em;
+}
+
+.mk-footer-toast {
+  position: fixed;
+  z-index: 2100;
+  right: 22px;
+  bottom: 22px;
+  max-width: min(360px, calc(100vw - 44px));
+  padding: 15px 18px;
+  background: #0d131c;
+  border: 1px solid rgba(24, 136, 255, 0.4);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.42);
+}
+
+.mk-footer-toast[hidden] {
+  display: none;
+}
+
+@media (max-width: 1040px) {
+  .mk-footer__main {
+    grid-template-columns: 1.3fr 0.8fr 0.9fr;
+  }
+
+  .mk-footer__community {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 720px) {
+  .mk-footer__main {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .mk-footer__identity,
+  .mk-footer__community {
+    grid-column: 1 / -1;
+  }
+
+  .mk-footer__bottom .mk-container {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 14px;
+  }
+}
+
+@media (max-width: 460px) {
+  .mk-footer__main {
+    grid-template-columns: 1fr;
+  }
+
+  .mk-footer__identity,
+  .mk-footer__community {
+    grid-column: auto;
+  }
+}

@@ -8,5 +8,7 @@ import './wiki/index.js';
 import './wiki/search.js';
 import './wiki/sidebar.js';
 import './pages/coming-soon.js';
-
-
+import './pages/404.js';
+import "./components/footer.js";
+import "./components/cookies.js";
+import "./pages/legal.js";

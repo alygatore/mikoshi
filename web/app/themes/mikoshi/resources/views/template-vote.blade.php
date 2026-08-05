@@ -98,7 +98,7 @@
               type="button"
               class="mk-vote-button mk-vote-button--secondary"
               data-copy-server
-              data-server-ip="{{ $serverIp ?? 'play.mikoshi.fr' }}"
+              data-server-ip="{{ $serverIp ?? 'playmikoshi.fr' }}"
             >
               Copier l’IP du serveur
             </button>

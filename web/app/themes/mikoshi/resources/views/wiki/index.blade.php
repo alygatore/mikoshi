@@ -17,7 +17,7 @@
 
   <div class="mk-wiki-hero-panel__status">
     <span><i></i> SYSTÈME OPÉRATIONNEL</span>
-    <strong>{{ $serverIp ?? 'play.mikoshi.fr' }}</strong>
+    <strong>{{ $serverIp ?? 'playmikoshi.fr' }}</strong>
     <small>{{ $serverVersion ?? 'Minecraft Java' }}</small>
   </div>
 </section>

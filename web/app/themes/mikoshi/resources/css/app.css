@@ -11,7 +11,10 @@
 @import "./wiki/search.css";
 @import "./wiki/sidebar.css";
 @import "./pages/coming-soon.css";
-
+@import "./pages/404.css";
+@import "./components/footer.css";
+@import "./components/cookies.css";
+@import "./pages/legal.css";
 
 
 @source "../../app/**/*.php";

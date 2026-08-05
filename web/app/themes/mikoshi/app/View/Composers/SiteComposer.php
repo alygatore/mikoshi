@@ -64,7 +64,7 @@ class SiteComposer extends Composer
 
     private function serverIp(): string
     {
-        return 'play.mikoshi.fr';
+        return 'playmikoshi.fr';
     }
 
     private function serverVersion(): string
