@@ -369,6 +369,153 @@
   box-shadow: 0 12px 28px rgba(240, 38, 50, 0.24);
 }
 
+.mk-launch-testers {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: clamp(20px, 3vw, 36px);
+  align-items: center;
+  overflow: hidden;
+  padding: clamp(26px, 4vw, 40px);
+  background:
+    linear-gradient(110deg, rgba(240, 38, 50, 0.1), transparent 34%),
+    linear-gradient(290deg, rgba(24, 136, 255, 0.1), transparent 34%),
+    rgba(7, 11, 17, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.mk-launch-testers::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 42%;
+  height: 2px;
+  content: "";
+  background: linear-gradient(90deg, var(--mk-launch-red), transparent);
+  box-shadow: 0 0 20px rgba(240, 38, 50, 0.45);
+}
+
+.mk-launch-testers::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 42%;
+  height: 2px;
+  content: "";
+  background: linear-gradient(90deg, transparent, var(--mk-launch-blue));
+  box-shadow: 0 0 20px rgba(24, 136, 255, 0.45);
+}
+
+.mk-launch-testers__signal {
+  display: grid;
+  align-self: stretch;
+  min-width: 70px;
+  place-items: center;
+  color: var(--mk-launch-red);
+  font-family: "Orbitron", monospace;
+  font-size: 0.72rem;
+  font-weight: 900;
+  background: rgba(240, 38, 50, 0.08);
+  border: 1px solid rgba(240, 38, 50, 0.24);
+}
+
+.mk-launch-testers__signal i {
+  width: 8px;
+  height: 8px;
+  background: var(--mk-launch-red);
+  border-radius: 50%;
+  box-shadow: 0 0 16px rgba(240, 38, 50, 0.9);
+  animation: mk-launch-pulse 1.8s ease-in-out infinite;
+}
+
+.mk-launch-testers__content {
+  max-width: 700px;
+}
+
+.mk-launch-testers__label {
+  color: #7f8b9b;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+}
+
+.mk-launch-testers h2 {
+  margin: 10px 0 0;
+  font-family: "Orbitron", "Rajdhani", sans-serif;
+  font-size: clamp(1.65rem, 3.5vw, 3rem);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+.mk-launch-testers h2 span {
+  display: block;
+  color: var(--mk-launch-blue);
+}
+
+.mk-launch-testers__content > p {
+  max-width: 650px;
+  margin: 16px 0 0;
+  color: var(--mk-launch-muted);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.mk-launch-testers__missions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mk-launch-testers__missions li {
+  padding: 7px 10px;
+  color: #aeb8c6;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mk-launch-testers__missions li::before {
+  margin-right: 7px;
+  color: var(--mk-launch-red);
+  content: "+";
+}
+
+.mk-launch-testers__button {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: 0 16px;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 900;
+  text-decoration: none;
+  background: rgba(240, 38, 50, 0.12);
+  border: 1px solid rgba(240, 38, 50, 0.3);
+  transition:
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.mk-launch-testers__button:hover {
+  background: #f02632;
+  box-shadow: 0 14px 30px rgba(240, 38, 50, 0.22);
+}
+
+
+.mk-launch-testers__button span {
+  font-size: 1.15rem;
+}
+
 .mk-launch-countdown {
   display: flex;
   flex-wrap: wrap;
@@ -462,6 +609,18 @@
     grid-template-columns: 1fr;
   }
 
+  .mk-launch-testers {
+    grid-template-columns: 54px minmax(0, 1fr);
+  }
+
+  .mk-launch-testers__signal {
+    min-width: 54px;
+  }
+
+  .mk-launch-testers__button {
+    grid-column: 1 / -1;
+  }
+
   .mk-launch__footer {
     gap: 12px;
     flex-wrap: wrap;
@@ -485,6 +644,23 @@
     height: 50px;
   }
 
+  .mk-launch-testers {
+    grid-template-columns: 1fr;
+    padding: 24px 18px;
+  }
+
+  .mk-launch-testers__signal {
+    display: flex;
+    min-height: 36px;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 12px;
+  }
+
+  .mk-launch-testers__button {
+    grid-column: auto;
+  }
+
   .mk-launch-countdown > div {
     min-width: 72px;
   }
@@ -495,7 +671,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .mk-launch__status-dot {
+  .mk-launch__status-dot,
+  .mk-launch-testers__signal i {
     animation: none;
   }
 

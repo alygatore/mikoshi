@@ -102,6 +102,43 @@ Template Name: Attente lancement Mikoshi
           </article>
         </div>
 
+        <section class="mk-launch-testers" aria-labelledby="mk-launch-testers-title">
+          <div class="mk-launch-testers__signal" aria-hidden="true">
+            <span>03</span>
+            <i></i>
+          </div>
+
+          <div class="mk-launch-testers__content">
+            <span class="mk-launch-testers__label">APPEL À CANDIDATURES // PHASE DE TEST</span>
+
+            <h2 id="mk-launch-testers-title">
+              Recherche de testeurs
+              <span>pour le serveur</span>
+            </h2>
+
+            <p>
+              MIKOSHI entre dans sa phase de test. Nous recherchons des joueurs motivés
+              pour explorer le serveur en avant-première et nous aider à affiner l’expérience.
+            </p>
+
+            <ul class="mk-launch-testers__missions" aria-label="Missions des testeurs">
+              <li>Tester le gameplay</li>
+              <li>Signaler les bugs</li>
+              <li>Partager ses retours</li>
+            </ul>
+          </div>
+
+          <a
+            href="{{ $discordUrl }}"
+            class="mk-launch-testers__button"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Devenir testeur
+            <span aria-hidden="true">→</span>
+          </a>
+        </section>
+
         @if ($launchDate)
           <section class="mk-launch-countdown" aria-label="Compte à rebours avant le lancement">
             <div>
